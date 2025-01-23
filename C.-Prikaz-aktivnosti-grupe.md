@@ -246,7 +246,7 @@ Teme sastanka:
 * geolokacija  
 * search engine
 
-### 26. Sastanak, 10. Laboratorijska vježba   
+### 26. Sastanak, 11. Laboratorijska vježba   
 
 Datum: 20. siječnja  
 Prisustvovali: Marko Cindrić, Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić, Marko Ćiril Zovko  
