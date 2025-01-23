@@ -12,3 +12,7 @@ Kontinuirano osvježavanje Popisati sve reference i literaturu koja je pomogla p
 10. https://www.w3schools.com/
 11. https://github.com/alan2207/bulletproof-react/tree/master
 12. https://youtu.be/SqcY0GlETPk?si=rUiMQkRExZkszzqI, React Tutorial for Beginners : Programming with Mosh
+13. weatherbit.io
+14. https://www.w3schools.com/html/html5_geolocation.asp
+15. https://react-leaflet.js.org/
+16. https://dev.to/hackmamba/how-to-implement-oauth2-in-web-apps-in-5-easy-steps-a-beginners-guide-2mgc
