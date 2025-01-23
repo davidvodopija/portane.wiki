@@ -153,6 +153,143 @@ Teme sastanka:
 * spajanje frontenda i backenda
 * priprema za predaju projekta
 
+### 16. Sastanak 
+
+Datum: 13. prosinca  
+Prisustvovali: Marko Cindrić, Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić, Marko Ćiril Zovko  
+
+Teme sastanka:  
+* nastavak projekta
+* funkcionalnosti
+
+### 17. Sastanak, 8. Laboratorijska vježba
+
+Datum: 16. prosinca  
+Prisustvovali: Lara Topalović, David Vodopija 
+
+Teme sastanka:  
+* sastanak s asistentom i demonstratorom  
+* osposobljene funkcionalnosti
+
+### 18. Sastanak  
+
+Datum: 20. prosinca  
+Prisustvovali: Marko Cindrić, Marko Ćiril Zovko  
+
+Teme sastanka:  
+* dijagram aktivnosti
+* dijagram spajanja
+
+### 19. Sastanak  
+
+Datum: 28. prosinca  
+Prisustvovali: Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić  
+
+Teme sastanka:  
+* rad na dizajnu stranice  
+* rad na backendu
+
+### 20. Sastanak, 9. Laboratorijska vježba  
+
+Datum: 9. siječnja 
+Prisustvovali: Borna Lešić, Marko Ćiril Zovko  
+
+Teme sastanka:  
+* sastanak s asistentom i demonstratorom  
+* dizajn stranice  
+* dijagrami spajanja  
+
+### 21. Sastanak  
+
+Datum: 10. siječnja  
+Prisustvovali: Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić  
+
+Teme sastanka:  
+* rad na backendu i frontendu  
+* geolokacija ormara 
+
+### 22. Sastanak  
+
+Datum: 11. siječnja  
+Prisustvovali: Marko Cindrić, Marko Ćiril Zovko  
+
+Teme sastanka:  
+* Selenium testovi  
+* dijagram spajanja 
+
+### 23. Sastanak  
+
+Datum: 12. siječnja  
+Prisustvovali: Marko Cindrić, Roko Domović, Boris Španić, David Vodopija, Lara Topalović  
+
+Teme sastanka:  
+* razvoj kategorija i stilova odjeće  
+* dijagram aktivnosti  
+
+### 24. Sastanak, 10. Laboratorijska vježba 
+
+Datum: 13. siječnja  
+Prisustvovali: Marko Cindrić, Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić, Marko Ćiril Zovko  
+
+Teme sastanka:  
+* sastanak s asistentom i demonstratorom 
+* Selenium testovi 
+* kategorije i stilovi odjeće 
+
+### 25. Sastanak 
+
+Datum: 16. siječnja  
+Prisustvovali: Marko Cindrić, Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić, Marko Ćiril Zovko  
+
+Teme sastanka:    
+* dijagram razmještaja
+* geolokacija  
+* search engine
+
+### 26. Sastanak, 10. Laboratorijska vježba   
+
+Datum: 20. siječnja  
+Prisustvovali: Marko Cindrić, Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić, Marko Ćiril Zovko  
+
+Teme sastanka:  
+* funkcionalni zahtjevi projekta  
+* sekvencijski dijagrami  
+* rad na frontendu  
+* rad na backendu  
+
+### 27. Sastanak  
+
+Datum: 22. siječnja  
+Prisustvovali: Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić, Marko Ćiril Zovko, Marko Cindrić
+
+Teme sastanka:  
+* OAuth2 (Google, Facebook, Apple)  
+* search engine 
+* dijagram komponenti 
+ 
+
+### 28. Sastanak  
+
+Datum: 23. siječnja  
+Prisustvovali: Roko Domović, Boris Španić, David Vodopija, Lara Topalović, Borna Lešić, Marko Ćiril Zovko, Marko Cindrić
+
+Teme sastanka:  
+* OAuth2 (Google, Facebook, Apple)  
+* Završni rad na frontendu i backendu
+* Zaključak 
+* dijagram komponenti 
+
+
+Teme sastanka:  
+* rad na frontendu  
+* rad na backendu  
+* funkcionalnost registracije  
+* baza podataka  
+
+
+
+
+
 # Tablica aktivnosti
 _Kontinuirano osvježavanje_
 ![](https://github.com/davidvodopija/portane/blob/devdoc/Dokumentacija/Tablica_aktivnosti.jpg)
