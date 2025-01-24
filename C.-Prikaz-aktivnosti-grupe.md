@@ -296,7 +296,23 @@ Teme sastanka:
 
 # Dijagram pregleda promjena
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
+![all commits](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/Commits%20over%20time.png)
+
+![Cindric](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/Marko-Cindric's%20Commits.png)
+
+![Boris1](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/BorisBarca's%20Commits.png)
+
+![Vodopija](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/davidvodopija's%20Commits.png)
+
+![Lara](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/topaloviccc's%20Commits.png)
+
+![Zovko](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/MarkoCirilZovko's%20Commits.png)
+
+![Roko](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/RoKo30's%20Commits.png)
+
+![Borna](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/Boban067's%20Commits.png)
+
+![Boris2](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/grafovi%20commitova/borisspanic's%20Commits.png)
 
 # Kjučni izazovi i rješenja
 
