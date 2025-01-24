@@ -291,36 +291,8 @@ Teme sastanka:
 
 
 # Tablica aktivnosti
-_Kontinuirano osvježavanje_
+
 ![](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/tablica_aktivnosti_updated.jpg)
-
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
 
 # Dijagram pregleda promjena
 
@@ -328,6 +300,6 @@ Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kra
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Ključni izazov s kojim smo se susreli bio je savladavanje novih tehnologija kako bi se mogla izraditi kvalitetna web-aplikacija. Mnogi od nas su se prvi put susreli sa Reactom, Bootstrapom, cak nam je i GitHub bio nepoznanica. Ovaj je izazov riješen postepeno, kontinuiranim učenjem na vlastitim pogreškama. Tome je svakako pridonijelo bogatstvo edukativnog sadržaja na internetu. 
+
+Najvažnija lekcija koju smo naučili tijekom izrade ovog projekta je da nikad ne smiješ precijeniti vlastite sposobnosti. Bezbroj se puta dogodilo da nešto nije radilo, a mislili smo da će se to brzo i lako popraviti. Nerijetko se popravak takvih „sitnica“ odužio duboko u noćne sate. Izradu projekta svakako je potrebno započeti rano i ozbiljno kako bi se stigla napraviti kvalitetna aplikacija koja ispunjava funkcijske zahtjeve.
