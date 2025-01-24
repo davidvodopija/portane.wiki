@@ -292,7 +292,7 @@ Teme sastanka:
 
 # Tablica aktivnosti
 _Kontinuirano osvježavanje_
-![](https://github.com/davidvodopija/portane/blob/devdoc/Dokumentacija/tablica_aktivnosti_updated.jpg)
+![][tablica_aktivnosti_updated.jpg](https://github.com/davidvodopija/portane/blob/main/Dokumentacija/tablica_aktivnosti_updated.jpg)
 
 
 * Upravljanje projektom
