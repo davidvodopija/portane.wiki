@@ -20,5 +20,5 @@
 | 1.8  | Ispitivanje programskog rješenja                        | Boris Španić, Marko Ćiril Zovko | 21.01.2025  |
 | 1.9  | Upute za puštanje u pogon                               | David Vodopija, Marko Cindrić | 21.01.2025  |
 | 2.0  | Prikaz aktivnosti grupe                                 | Marko Ćiril Zovko             | 22.01.2025  |
-| 2.1  | Zaključak i budući rad                                  | Marko Ćiril Zovko             | 23.02.2025  |
+| 2.1  | Zaključak i budući rad                                  | Marko Ćiril Zovko             | 23.01.2025  |
 
